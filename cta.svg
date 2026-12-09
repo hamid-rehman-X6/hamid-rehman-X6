@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 220" width="1280" height="220" role="img" aria-label="Have something worth shipping? hamidrehman1012@gmail.com">
+<style>
+text{font-family:-apple-system,'SF Pro Display','Segoe UI',Inter,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,'SF Mono','JetBrains Mono',Menlo,Consolas,monospace;letter-spacing:2px}
+.arr{animation:nudge 2.4s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(10px)}}
+.sweep{animation:sw 6s ease-in-out infinite alternate}
+@keyframes sw{to{transform:translateX(420px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#8E2DE2" stop-opacity=".45"/><stop offset="1" stop-color="#8E2DE2" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="220" rx="22" fill="#09090D"/>
+<g class="sweep"><ellipse cx="300" cy="110" rx="420" ry="160" fill="url(#g)"/></g>
+<rect x=".5" y=".5" width="1279" height="219" rx="22" fill="none" stroke="#fff" stroke-opacity=".09"/>
+<text class="m" x="64" y="68" font-size="12" fill="#C4B5FD">NEXT PROJECT</text>
+<text x="64" y="122" font-size="44" font-weight="600" fill="#F4F4F5" letter-spacing="-1.2">Have something worth shipping?</text>
+<text class="m" x="64" y="168" font-size="16" fill="#A1A1AA" letter-spacing="1">hamidrehman1012@gmail.com</text>
+<g class="arr"><path d="M1130 110H1196M1170 84L1196 110L1170 136" fill="none" stroke="#A855F7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
